@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donation Offers</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #d4fc79, #96e6a1);
+      margin: 0;
+      
+     padding-top: 50px;
+      color: #2c3e50;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background-color: #145a32;
+      color: white;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 15px 0;
+      position: fixed;
+      top: 0;
+      
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #c3f313;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: #1b5e20;
+    }
+
+    p.subtitle {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #2f4f4f;
+      margin-bottom: 40px;
+    }
+
+    .offers {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      width: 280px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    .card h2 {
+      margin: 10px 0;
+      font-size: 1.8rem;
+      color: #27ae60;
+    }
+
+    .card p {
+      font-size: 15px;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .card button {
+      margin-top: 10px;
+      padding: 10px 25px;
+      background: linear-gradient(45deg, #43a047, #2ecc71);
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      transition: background 0.3s ease;
+    }
+
+    .card button:hover {
+      background: linear-gradient(45deg, #1b5e20, #43a047);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 14px;
+      color: #1b1b1b;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Navigation Bar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="trees.html">Trees</a>
+    <a href="areas.html">Areas</a>
+    <a href="donation.html">Donation Offers</a>
+    <a href="help.html">Help</a>
+  </nav>
+
+  <h1>Donation Offers 🎁</h1>
+  <p class="subtitle">Choose a plan and start making the Earth greener 🌳</p>
+
+  <div class="offers">
+    <div class="card">
+      <h2>₹100</h2>
+      <p>🌱 Plant 1 Tree + Get Photo Proof</p>
+      <button>Donate Now</button>
+    </div>
+    <div class="card">
+      <h2>₹500</h2>
+      <p>🌿 Plant 5 Trees + Get Growth Reports</p>
+      <button>Donate Now</button>
+    </div>
+    <div class="card">
+      <h2>₹1000</h2>
+      <p>🌳 Plant 12 Trees + GPS Tracking + Certificate</p>
+      <button>Donate Now</button>
+    </div>
+    <div class="card">
+      <h2>₹2500</h2>
+      <p>🌲 Plant 30 Trees + Personalized Certificate</p>
+      <button>Donate Now</button>
+    </div>
+    <div class="card">
+      <h2>₹5000</h2>
+      <p>🌴 Plant 60 Trees + Get Lifetime Supporter Badge</p>
+      <button>Donate Now</button>
+    </div>
+  </div>
+
+  <footer>💚 Every donation helps us grow a greener tomorrow.</footer>
+</body>
+</html>

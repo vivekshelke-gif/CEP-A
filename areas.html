@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Areas We Cover | E-Plant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5fff7;
+    }
+
+    nav {
+      background-color: #145a32;
+      color: white;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 15px 0;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+    nav a:hover { color: #c3f313; }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 40px;
+      background: linear-gradient(to right, #c3f313, #6cf907);
+      color: #0c0303;
+    }
+    header h1 { margin: 0; font-size: 2.5em; text-decoration: underline; }
+    header p { font-size: 1.2em; margin-top: 10px; }
+
+    .states-grid {
+      max-width: 1200px;
+      margin: 40px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 0 20px;
+    }
+
+    .state-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      text-align: center;
+      padding: 20px;
+      cursor: pointer;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .state-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.25);
+    }
+    .state-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .state-card h3 { margin: 10px 0 5px; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(to right, #c3f313, #6cf907);
+      color: #120d0d;
+      margin-top: 50px;
+    }
+
+    @media(max-width:768px){
+      header h1 { font-size: 2em; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="trees.html">Trees</a>
+    <a href="areas.html">Areas</a>
+    <a href="donation.html">Donation Offers</a>
+    <a href="help.html">Help</a>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Areas We Cover 📍</h1>
+    <p>Click any state to see where to plant a trees 🌱</p>
+  </header>
+
+  <!-- States Grid -->
+  <div class="states-grid">
+    <!-- Each state card opens Google Maps of that state -->
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Andhra+Pradesh','_blank')">
+      <img src="images2/andhrapradesh.jpg" alt="Andhra Pradesh">
+      <h3>Andhra Pradesh</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Arunachal+Pradesh','_blank')">
+      <img src="images2/arunachalpradesh.jpg" alt="Arunachal Pradesh">
+      <h3>Arunachal Pradesh</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Assam','_blank')">
+      <img src="images2/assam.png" alt="Assam">
+      <h3>Assam</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Bihar','_blank')">
+      <img src="images2/bihar.jpg" alt="Bihar">
+      <h3>Bihar</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Chhattisgarh','_blank')">
+      <img src="images2/chhattisgarh.png" alt="Chhattisgarh">
+      <h3>Chhattisgarh</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Goa','_blank')">
+      <img src="images2/goa.jpg" alt="Goa">
+      <h3>Goa</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Gujarat','_blank')">
+      <img src="images2/gujarat.png" alt="Gujarat">
+      <h3>Gujarat</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Haryana','_blank')">
+      <img src="images2/haryana.jpg" alt="Haryana">
+      <h3>Haryana</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Himachal+Pradesh','_blank')">
+      <img src="images2/himachalpradesh.jpg" alt="Himachal Pradesh">
+      <h3>Himachal Pradesh</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Jharkhand','_blank')">
+      <img src="images2/jharkhand.png" alt="Jharkhand">
+      <h3>Jharkhand</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Karnataka','_blank')">
+      <img src="images2/karnataka.jpg" alt="Karnataka">
+      <h3>Karnataka</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Kerala','_blank')">
+      <img src="images2/kerala.jpg" alt="Kerala">
+      <h3>Kerala</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Madhya+Pradesh','_blank')">
+      <img src="images2/madhyapradesh.jpg" alt="Madhya Pradesh">
+      <h3>Madhya Pradesh</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Maharashtra','_blank')">
+      <img src="images2/maharashtra.jpg" alt="Maharashtra">
+      <h3>Maharashtra</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Manipur','_blank')">
+      <img src="images2/manipur.jpg" alt="Manipur">
+      <h3>Manipur</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Meghalaya','_blank')">
+      <img src="images2/meghalaya.jpg" alt="Meghalaya">
+      <h3>Meghalaya</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Mizoram','_blank')">
+      <img src="images2/mizoram.jpg" alt="Mizoram">
+      <h3>Mizoram</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Nagaland','_blank')">
+      <img src="images2/nagaland.jpg" alt="Nagaland">
+      <h3>Nagaland</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Odisha','_blank')">
+      <img src="images2/odisha.jpg" alt="Odisha">
+      <h3>Odisha</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Punjab','_blank')">
+      <img src="images2/punjab.jpg" alt="Punjab">
+      <h3>Punjab</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Rajasthan','_blank')">
+      <img src="images2/rajasthan.jpg" alt="Rajasthan">
+      <h3>Rajasthan</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Sikkim','_blank')">
+      <img src="images2/sikkim.png" alt="Sikkim">
+      <h3>Sikkim</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Tamil+Nadu','_blank')">
+      <img src="images2/tamilnadu.jpg" alt="Tamil Nadu">
+      <h3>Tamil Nadu</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Telangana','_blank')">
+      <img src="images2/telangana.jpg" alt="Telangana">
+      <h3>Telangana</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Tripura','_blank')">
+      <img src="images2/tripura.jpg" alt="Tripura">
+      <h3>Tripura</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Uttar+Pradesh','_blank')">
+      <img src="images2/uttarpradesh.jpg" alt="Uttar Pradesh">
+      <h3>Uttar Pradesh</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/Uttarakhand','_blank')">
+      <img src="images2/uttarakhand.jpg" alt="Uttarakhand">
+      <h3>Uttarakhand</h3>
+    </div>
+
+    <div class="state-card" onclick="window.open('https://www.google.com/maps/place/West+Bengal','_blank')">
+      <img src="images2/westbengal.jpg" alt="West Bengal">
+      <h3>West Bengal</h3>
+    </div>
+  </div>
+
+  <footer>
+    <p>🌳 E-Plant © 2025. Together, let’s grow a greener future.</p>
+  </footer>
+
+</body>
+</html>

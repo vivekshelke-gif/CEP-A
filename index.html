@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>E-Plant - Grow Trees, Even When You're Busy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background-color: #f5fff7;
+            color: #333;
+        }
+
+        /* Navigation bar */
+        nav {
+            background-color: #145a32;
+            color: white;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 15px 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #c3f313;
+        }
+
+        header {
+            background: linear-gradient(to right, #c3f313, #6cf907);
+            color: rgb(12, 3, 3);
+            padding: 100px 20px 40px; /* increased top padding for nav */
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            text-decoration: underline;
+        }
+
+        header p {
+            font-size: 1.2em;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .section-title {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #010402;
+        }
+
+        .section-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 20px 0;
+            background: linear-gradient(to right, #e53beb, #4b3cec);
+            color: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-images {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            min-width: 140px;
+        }
+
+        .section-images img {
+            width: 100%;
+            max-width: 140px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+            object-fit: cover;
+        }
+
+        .section-text {
+            flex: 3;
+            min-width: 250px;
+        }
+
+        .donate button {
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1em;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .donate button:hover {
+            background-color: #1e8449;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(to right, #c3f313, #6cf907);
+            color: rgb(18, 13, 13);
+        }
+
+        .icon {
+            margin-right: 10px;
+            color: #27ae60;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+            line-height: 1.6;
+        }
+
+        ul li::before {
+            content: "🌿 ";
+        }
+
+        @media (max-width: 768px) {
+            .section-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .section-images {
+                flex-direction: row;
+                gap: 10px;
+                min-width: auto;
+                overflow-x: auto;
+            }
+
+            .section-images img {
+                max-width: 120px;
+                flex-shrink: 0;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .section-title {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="trees.html">Trees</a>
+        <a href="areas.html">Areas</a>
+        <a href="donation.html">Donation Offers</a>
+        <a href="help.html">Help</a>
+    </nav>
+
+    <header>
+        <h1>E-Plant</h1>
+        <p>We plant trees on your behalf. Make an impact, even on your busiest days.</p>
+    </header>
+
+    <section class="about">
+        <div class="section-container">
+            <div class="section-images">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Tree 1" />
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=400&q=80" alt="Tree 2" />
+                <img src="images/EPLANT.jfif" alt="Tree 3" />
+            </div>
+            <div class="section-text">
+                <h2 class="section-title"><i class="fas fa-leaf icon"></i>About E-Plant</h2>
+                <p>
+                    E-Plant is a digital platform designed for people who care about the environment
+                    but don't have the time to plant trees themselves. Whether you're a busy
+                    professional, student, or simply unable to plant, you can contribute by
+                    donating. Our trusted team will plant trees on your behalf and send you daily
+                    reports for a month — including photos, GPS coordinates, and growth progress.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="section-container">
+            <div class="section-images">
+                <img src="images/1.jfif" alt="Planting seeds" />
+                <img src="images/2.jfif" alt="Tree seedling" />
+            </div>
+            <div class="section-text">
+                <h2 class="section-title"><i class="fas fa-seedling icon"></i>How It Works</h2>
+                <ul>
+                    <li>Choose how many trees you'd like to sponsor</li>
+                    <li>Make a secure donation</li>
+                    <li>We hire local laborers to plant your trees</li>
+                    <li>You receive daily updates, photos, and location reports for 30 days</li>
+                    <li>You make a lasting difference for the environment</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="donate">
+        <div class="section-container">
+            <div class="section-images">
+                <img src="images/donate.png" alt="Donation" />
+            </div>
+            <div class="section-text">
+                <h2 class="section-title"><i class="fas fa-donate icon"></i>Make a Donation</h2>
+                <p>
+                    Your support helps us plant more trees, support local workers, and fight climate
+                    change.
+                </p>
+                <button onclick="alert('Donation portal coming soon!')">Donate Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact">
+        <div class="section-container">
+            <div class="section-images">
+                <img src="images/contact.png" alt=Contact support" />
+            </div>
+            <div class="section-text">
+                <h2 class="section-title"><i class="fas fa-envelope icon"></i>Contact Us</h2>
+                <p>Email: support@e-plant.org</p>
+                <p>Instagram: @eplant_official</p>
+                <p>Location: Global - We plant in deforested and urban areas</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>🌳 E-Plant © 2025. Together, let’s grow a greener future.</p>
+    </footer>
+</body>
+</html>

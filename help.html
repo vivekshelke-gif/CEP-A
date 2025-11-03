@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Help Center | E-Plant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to right, #f5fff7, #e6ffe0);
+      margin: 0;
+      color: #333;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background-color: #145a32;
+      color: white;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      padding: 15px 0;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #c3f313;
+    }
+
+    header {
+      background: linear-gradient(to right, #c3f313, #6cf907);
+      color: #111;
+      padding: 100px 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8em;
+      margin: 0;
+      text-decoration: underline;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    /* Help Section */
+    .help-container {
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .help-card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .help-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .help-card h3 {
+      margin-top: 0;
+      color: #145a32;
+      font-size: 1.3em;
+    }
+
+    .help-card p {
+      color: #333;
+      font-size: 0.95em;
+    }
+
+    /* Contact Button */
+    .contact-section {
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    .contact-section button {
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact-section button:hover {
+      background-color: #1e8449;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(to right, #c3f313, #6cf907);
+      color: #111;
+      font-weight: 500;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        gap: 20px;
+        font-size: 16px;
+      }
+
+      header h1 {
+        font-size: 2em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="trees.html">Trees</a>
+    <a href="areas.html">Areas</a>
+    <a href="donation.html">Donation Offers</a>
+    <a href="help.html">Help</a>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Help Center 🤝</h1>
+    <p>We’re here to help you with donations, tracking, and support.</p>
+  </header>
+
+  <!-- Help Options -->
+  <section class="help-container">
+    <div class="help-card">
+      <h3>🌱 How to Donate?</h3>
+      <p>Follow our easy guide to make your tree donation securely and instantly.</p>
+    </div>
+
+    <div class="help-card">
+      <h3>📦 Track My Trees</h3>
+      <p>See daily GPS updates and growth reports of trees you donated.</p>
+    </div>
+
+    <div class="help-card">
+      <h3>💳 Payment Issues</h3>
+      <p>Facing payment failure or deduction issues? Get instant assistance.</p>
+    </div>
+
+    <div class="help-card">
+      <h3>📧 Contact Support</h3>
+      <p>Need quick help? Our support team is available 24/7 to assist you.</p>
+    </div>
+
+    <div class="help-card">
+      <h3>❓ FAQs</h3>
+      <p>Find quick answers to the most common questions about E-Plant.</p>
+    </div>
+
+     <div class="help-card">
+      <h3>🌍 About Our Mission</h3>
+      <p>Learn about our vision, goals, and the impact we’re making together.</p>
+    </div>
+
+  </section>
+
+
+  <!-- Contact Button -->
+  <div class="contact-section">
+       <button onclick="window.location.href='mailto:support@e-plant.org'">Contact Us</button>
+  </div>
+
+
+  <!-- Footer -->
+  <footer>
+    🌳 E-Plant © 2025. Together, let’s grow a greener future.
+  </footer>
+</body>
+</html>
